@@ -1,0 +1,126 @@
+{
+ "firma": "Gut Pritzier Milchproduktion",
+ "stelle": "Maschinist (m/w/d)",
+ "ort": "Pritzier",
+ "plz": "19230",
+ "branche": "landwirtschaft",
+ "stelle_id": 271,
+ "farbe_primary": "#2F3437",
+ "farbe_secondary": "#3E6B4E",
+ "region_badge": "Pritzier & Umgebung",
+ "benefit_top": "Wohnraum-Angebot",
+ "benefits": [
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Weihnachtsgeld",
+  "Wohnraum-Angebot (kostenlos oder entgeltlich) und Hilfe bei der Wohnungssuche",
+  "Flexible Arbeitszeiten und keine Montageeinsätze mit Übernachtung",
+  "Kita-Zuschuss und Kostenübernahme für berufliche Zertifizierungen",
+  "Flache Hierarchien, freundliches Arbeitsklima und regelmäßige Firmenfeiern",
+  "Interne Karrierechancen"
+ ],
+ "aufgaben": [
+  "Du fütterst unsere Tiere",
+  "Du bereitest die Futtermischungen vor",
+  "Du bringst das Futter aus",
+  "Du bedienst den Volvo Radlader und den Traktor mit Futtermischwagen",
+  "Du sorgst für saubere Futterhygiene"
+ ],
+ "anforderung": "Du bringst Erfahrung in der Landwirtschaft und mit Futtermischungen mit, kennst dich mit moderner Landtechnik aus und kannst Maschinen wie Radlader und Futtermischwagen bedienen. Du arbeitest eigenverantwortlich, genau und zuverlässig, bist flexibel und ein echter Teamplayer. Dazu hast du den Führerschein Klasse T.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Landwirtschaft",
+   "icon": "🌾",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung mit Radlader / Futtermischwagen",
+     "icon": "🚜"
+    },
+    {
+     "label": "Erfahrung mit Traktor / Landtechnik",
+     "icon": "🔧"
+    },
+    {
+     "label": "Noch wenig Erfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Tierhaltung / Milchvieh",
+   "icon": "🐄",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung mit Radlader / Futtermischwagen",
+     "icon": "🚜"
+    },
+    {
+     "label": "Erfahrung mit Traktor / Landtechnik",
+     "icon": "🔧"
+    },
+    {
+     "label": "Noch wenig Erfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Quereinstieg / anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Erfahrung mit Radlader / Traktor",
+     "icon": "🚜"
+    },
+    {
+     "label": "Ausbildung in einem anderen Beruf",
+     "icon": "📘"
+    },
+    {
+     "label": "Noch keine Berufserfahrung",
+     "icon": "🎒"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse T (Traktor)",
+   "icon": "🚜"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1996",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "50",
+    "label": "Mitarbeiter"
+   }
+  ],
+  "text": "Gut Pritzier Milchproduktion ist ein Milchviehbetrieb in Pritzier (19230) im Landkreis Ludwigslust-Parchim. Bei uns wird hoch mechanisiert gefüttert, unter anderem mit Volvo Radlader und einem großen Futtermischwagen mit modernster Technik."
+ },
+ "kunde_tab": "162 Gut Pritzier",
+ "quelle": "https://gut-pritzier.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-futtermischwagen.jpg",
+ "bilder": [
+  "img/portal/lp-01-mischwagen-traktor.jpg",
+  "img/portal/lp-03-futtergang.jpg",
+  "img/portal/lp-02-traktor.jpg",
+  "img/portal/lp-04-stall.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Pritzier (19230)"
+ },
+ "meta_geo": [
+  "Parkweg 6, 19230 Pritzier"
+ ]
+}
